@@ -1,0 +1,295 @@
+
+/* ===== Forest Green & Cream Theme ===== */
+
+:root {
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  color: #26352e;
+  background: #f7f5ef;
+  font-synthesis: none;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  background: #f7f5ef;
+  color: #26352e;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+/* ===== Header ===== */
+
+.header {
+  background: #123b32;
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.brand {
+  font-size: 24px;
+  font-weight: 750;
+  color: #ffffff;
+  letter-spacing: -0.5px;
+}
+
+.header-tag {
+  color: #dce9dc;
+  font-size: 13px;
+  letter-spacing: 0.4px;
+}
+
+/* ===== Main Layout ===== */
+
+.main-container {
+  max-width: 1050px;
+  margin: 55px auto;
+  padding: 0 22px;
+}
+
+/* ===== Hero Section ===== */
+
+.hero {
+  text-align: center;
+  margin-bottom: 38px;
+}
+
+.eyebrow {
+  display: inline-block;
+  color: #24745a;
+  background: #dce9dc;
+  padding: 8px 14px;
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: 1.5px;
+  margin-bottom: 18px;
+}
+
+.hero h1 {
+  font-size: 38px;
+  font-weight: 750;
+  letter-spacing: -1.2px;
+  margin-bottom: 14px;
+  color: #123b32;
+}
+
+.hero p:last-child {
+  color: #66756c;
+  line-height: 1.7;
+  font-size: 15px;
+}
+
+/* ===== Prediction Form ===== */
+
+.prediction-form {
+  background: #ffffff;
+  padding: 38px;
+  border-radius: 18px;
+  border: 1px solid #e5e9df;
+  box-shadow: 0 12px 35px rgba(18, 59, 50, 0.07);
+}
+
+.prediction-form h2 {
+  font-size: 23px;
+  font-weight: 700;
+  color: #123b32;
+  margin-bottom: 9px;
+}
+
+.form-description {
+  color: #7b887f;
+  font-size: 14px;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+/* ===== Input Grid ===== */
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.field label {
+  font-size: 13px;
+  font-weight: 650;
+  color: #344a3e;
+}
+
+.field input,
+.field select {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #dce4db;
+  border-radius: 9px;
+  background: #fbfcf9;
+  font-size: 14px;
+  color: #26352e;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s,
+    background 0.2s;
+}
+
+.field input:hover,
+.field select:hover {
+  border-color: #9db9a5;
+}
+
+.field input:focus,
+.field select:focus {
+  border-color: #24745a;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(36, 116, 90, 0.12);
+}
+
+/* ===== Predict Button ===== */
+
+.predict-button {
+  width: 100%;
+  margin-top: 32px;
+  padding: 16px;
+  border: none;
+  border-radius: 10px;
+  background: #24745a;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s,
+    box-shadow 0.2s;
+}
+
+.predict-button:hover:not(:disabled) {
+  background: #123b32;
+  transform: translateY(-2px);
+  box-shadow: 0 7px 18px rgba(18, 59, 50, 0.18);
+}
+
+.predict-button:disabled {
+  background: #91b3a0;
+  cursor: not-allowed;
+}
+
+/* ===== Prediction Result ===== */
+
+.prediction-result {
+  margin-top: 28px;
+  padding: 32px 20px;
+  text-align: center;
+  background: #edf5ec;
+  border: 1px solid #c9dfc9;
+  border-radius: 14px;
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+.prediction-result h3 {
+  color: #123b32;
+  font-size: 21px;
+  margin-bottom: 15px;
+}
+
+.prediction-result p {
+  color: #66756c;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.prediction-result strong {
+  display: block;
+  font-size: 50px;
+  font-weight: 800;
+  color: #24745a;
+  margin: 12px 0;
+}
+
+/* ===== Error Message ===== */
+
+.error-message {
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 9px;
+  background: #fff1ef;
+  border: 1px solid #f2cbc4;
+  color: #a33b2e;
+  font-size: 14px;
+  text-align: center;
+}
+
+/* ===== Footer ===== */
+
+footer {
+  text-align: center;
+  color: #87958b;
+  font-size: 13px;
+  margin: 32px 0;
+}
+
+/* ===== Animation ===== */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== Responsive Design ===== */
+
+@media (max-width: 600px) {
+  .header {
+    padding: 17px 5%;
+  }
+
+  .brand {
+    font-size: 20px;
+  }
+
+  .header-tag {
+    font-size: 10px;
+  }
+
+  .main-container {
+    margin: 35px auto;
+    padding: 0 15px;
+  }
+
+  .hero h1 {
+    font-size: 29px;
+  }
+
+  .prediction-form {
+    padding: 23px 19px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+    gap: 19px;
+  }
+
+  .prediction-result strong {
+    font-size: 42px;
+  }
+}
