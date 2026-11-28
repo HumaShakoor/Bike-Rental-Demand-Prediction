@@ -11,7 +11,10 @@ app = FastAPI(title="Bike Rental Demand Prediction API")
 # Allow requests from the React frontend
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173"],
+   allow_origins=[
+    "http://localhost:5173",
+    "https://bike-rental-frontend-kohl.vercel.app",
+],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
